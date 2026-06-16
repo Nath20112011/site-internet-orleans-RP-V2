@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Emergency Hamburg - Serveur Roblox RP</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">🚔 Emergency Hamburg</div>
+            <ul class="nav-links">
+                <li><a href="#accueil">Accueil</a></li>
+                <li><a href="#presentation">Présentation</a></li>
+                <li><a href="#regles">Règles</a></li>
+                <li><a href="#candidature">Candidature</a></li>
+                <li><a href="#boutique">Boutique</a></li>
+                <li><a href="#forum">Communauté</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="accueil" class="hero">
+        <div class="hero-content">
+            <h1>Emergency Hamburg</h1>
+            <p>Le serveur Roblox RP le plus immersif et passionnant</p>
+            <a href="#candidature" class="btn btn-primary">Rejoindre le serveur</a>
+        </div>
+    </section>
+
+    <!-- Présentation -->
+    <section id="presentation" class="presentation">
+        <div class="container">
+            <h2>À propos du serveur</h2>
+            <div class="presentation-grid">
+                <div class="card">
+                    <h3>🎮 Gameplay Immersif</h3>
+                    <p>Expérience de roleplay réaliste avec des mécaniques de jeu avancées pour une immersion totale.</p>
+                </div>
+                <div class="card">
+                    <h3>👥 Communauté Active</h3>
+                    <p>Rejoignez une communauté de joueurs passionnés et bienveillants toujours prêts à vous aider.</p>
+                </div>
+                <div class="card">
+                    <h3>🏆 Évolution du Personnage</h3>
+                    <p>Progressez dans votre carrière : Police, Pompiers, Ambulances, Criminels et bien plus !</p>
+                </div>
+                <div class="card">
+                    <h3>📅 Événements Réguliers</h3>
+                    <p>Des événements hebdomadaires pour vivre des aventures mémorables avec les autres joueurs.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Règles -->
+    <section id="regles" class="regles">
+        <div class="container">
+            <h2>Règles du serveur</h2>
+            <div class="rules-list">
+                <div class="rule-item">
+                    <h4>✅ Respect mutuel</h4>
+                    <p>Respectez tous les joueurs. Aucun harcèlement, discrimination ou insulte tolérée.</p>
+                </div>
+                <div class="rule-item">
+                    <h4>✅ Roleplay sérieux</h4>
+                    <p>Maintenez l'immersion du jeu. Pas de breaking character ou de comportements non-RP.</p>
+                </div>
+                <div class="rule-item">
+                    <h4>✅ Pas de cheat/Exploit</h4>
+                    <p>L'utilisation de cheats, exploits ou modifications est strictement interdite. Bannissement immédiat.</p>
+                </div>
+                <div class="rule-item">
+                    <h4>✅ Pas de spam/Flood</h4>
+                    <p>N'inondez pas le chat. Les messages répétitifs et spam seront punis.</p>
+                </div>
+                <div class="rule-item">
+                    <h4>✅ Aucun contenu toxique</h4>
+                    <p>Pas de contenu offensant, de haine ou de discrimination d'aucune sorte.</p>
+                </div>
+                <div class="rule-item">
+                    <h4>✅ Sécurité des mineurs</h4>
+                    <p>Nous prenons la sécurité des mineurs au sérieux. Tout comportement suspect sera signalé.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Candidature -->
+    <section id="candidature" class="candidature">
+        <div class="container">
+            <h2>Formulaire de Candidature</h2>
+            <form class="form" id="candidatureForm">
+                <div class="form-group">
+                    <label for="username">Pseudo Roblox *</label>
+                    <input type="text" id="username" name="username" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="age">Âge *</label>
+                    <input type="number" id="age" name="age" min="13" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="discord">Pseudo Discord *</label>
+                    <input type="text" id="discord" name="discord" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="experience">Expérience RP (en mois) *</label>
+                    <input type="number" id="experience" name="experience" min="0" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="role">Rôle souhaité *</label>
+                    <select id="role" name="role" required>
+                        <option value="">-- Sélectionner un rôle --</option>
+                        <option value="police">🚔 Police</option>
+                        <option value="pompiers">🚒 Pompiers</option>
+                        <option value="ambulances">🚑 Ambulances</option>
+                        <option value="criminel">😈 Criminel</option>
+                        <option value="civil">👤 Civil</option>
+                        <option value="autre">Autre</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="presentation">Présentez-vous (minimum 50 caractères) *</label>
+                    <textarea id="presentation" name="presentation" rows="5" minlength="50" required></textarea>
+                </div>
+
+                <div class="form-group">
+                    <label for="pourquoi">Pourquoi voulez-vous rejoindre Emergency Hamburg ? *</label>
+                    <textarea id="pourquoi" name="pourquoi" rows="5" minlength="50" required></textarea>
+                </div>
+
+                <div class="form-group">
+                    <label class="checkbox">
+                        <input type="checkbox" name="rules" required>
+                        J'accepte les règles du serveur
+                    </label>
+                </div>
+
+                <button type="submit" class="btn btn-primary">Envoyer ma candidature</button>
+            </form>
+            <p class="form-info">Les candidatures seront examinées par notre équipe. Vous recevrez une réponse sur Discord.</p>
+        </div>
+    </section>
+
+    <!-- Boutique -->
+    <section id="boutique" class="boutique">
+        <div class="container">
+            <h2>Boutique</h2>
+            <div class="products-grid">
+                <div class="product">
+                    <div class="product-image">💎</div>
+                    <h3>Pack Premium</h3>
+                    <p>3,99€</p>
+                    <ul>
+                        <li>✓ Tous les vêtements premium</li>
+                        <li>✓ 50 000 crédits en jeu</li>
+                        <li>✓ Bonus hebdomadaire</li>
+                    </ul>
+                    <button class="btn btn-secondary">Acheter</button>
+                </div>
+
+                <div class="product">
+                    <div class="product-image">👑</div>
+                    <h3>Pack VIP</h3>
+                    <p>7,99€</p>
+                    <ul>
+                        <li>✓ Tous les avantages Premium</li>
+                        <li>✓ 150 000 crédits en jeu</li>
+                        <li>✓ Badge VIP</li>
+                        <li>✓ Support prioritaire</li>
+                    </ul>
+                    <button class="btn btn-secondary">Acheter</button>
+                </div>
+
+                <div class="product">
+                    <div class="product-image">⭐</div>
+                    <h3>Pack Elite</h3>
+                    <p>14,99€</p>
+                    <ul>
+                        <li>✓ Tous les avantages VIP</li>
+                        <li>✓ 500 000 crédits en jeu</li>
+                        <li>✓ Badge Elite & Arme exclusive</li>
+                        <li>✓ Accès aux événements privés</li>
+                    </ul>
+                    <button class="btn btn-secondary">Acheter</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Forum/Communauté -->
+    <section id="forum" class="forum">
+        <div class="container">
+            <h2>Communauté</h2>
+            <div class="community-info">
+                <div class="community-card">
+                    <h3>💬 Discord</h3>
+                    <p>Rejoignez notre serveur Discord pour discuter, poser des questions et rester informé des mises à jour.</p>
+                    <a href="#" class="btn btn-secondary">Rejoindre Discord</a>
+                </div>
+                <div class="community-card">
+                    <h3>📰 Actualités</h3>
+                    <p>Restez à jour avec les dernières nouvelles, mises à jour et événements du serveur.</p>
+                    <a href="#" class="btn btn-secondary">Lire les actualités</a>
+                </div>
+                <div class="community-card">
+                    <h3>🏅 Classement</h3>
+                    <p>Consultez le classement des meilleurs joueurs et comparez vos stats avec les autres.</p>
+                    <a href="#" class="btn btn-secondary">Voir le classement</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Emergency Hamburg. Tous les droits réservés.</p>
+            <p>Roblox est une marque déposée de Roblox Corporation.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
